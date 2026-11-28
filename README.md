@@ -19,7 +19,7 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 - **6× Bone → Bone Block** *(faster crafting)*
 - **Budding Amethyst:** Craft from Amethyst Block/Cluster + Diamond Block *(extra diamond usage)*
 - **Cinnabar:** Craft from Sulfur + Netherrack
-- **Furnace:** Craft from Smooth Stone / Cleanstone
+- **Furnace:** Craft from Stone (Cleanstone)
 - **Cobweb:** Craft from String
 - **Dried Kelp Block → 9× Dried Kelp** *(CB)*
 - **Glow Ink Sac:** Craft from Ink Sac + Glow Berry or Lichen
