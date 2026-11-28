@@ -19,7 +19,7 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 - **6× Bone → Bone Block** *(faster crafting)*
 - **Budding Amethyst:** Craft from Amethyst Block/Cluster + Diamond Block *(extra diamond usage)*
 - **Cinnabar:** Craft from Sulfur + Netherrack
-- **Furnace:** Craft from Stone (Cleanstone)
+- **Furnace:** Craft from Stone
 - **Cobweb:** Craft from String
 - **Dried Kelp Block → 9× Dried Kelp** *(CB)*
 - **Glow Ink Sac:** Craft from Ink Sac + Glow Berry or Lichen
@@ -30,6 +30,7 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 - **Wool → 4× String** *(CB)*
 - **Chainmail Armor:** Craft all chainmail pieces using Iron Chains in standard armor shapes
 - **Beef Jerky:** Craft from Rotten Flesh *(stronger alternative to dried kelp: Nutrition 5, Saturation 9)*
+- **Powder Snow:** Custom crafting recipe for Powder Snow
 
 </details>
 
@@ -38,6 +39,7 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 
 - **Raw Copper / Raw Iron / Raw Gold Blocks → Ingot Blocks:** Bulk storage while mining, no craftback step needed before smelting, faster smelting + more XP
 - **Crying Obsidian → 3× Ghast Tear:** Uses 1 Lava Bucket in a standard furnace
+- **Trident Smelting & Blasting:** Smelt or blast Tridents
 
 </details>
 
@@ -64,7 +66,7 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 </details>
 
 <details>
-<summary> Drop & Loot Tweaks</summary>
+<summary>Drop & Loot Tweaks</summary>
 
 - **Guardians** have a **1% chance** to drop a **Sponge**
 
