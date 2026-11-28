@@ -1,138 +1,99 @@
+Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Java Edition** while keeping the core vanilla feel!
 
-Description from [modrint.com](https://modrinth.com/datapack/vanilla-recipes-reforged)
+**Vanilla Recipes Reforged** adds quality-of-life recipes, uncrafting (*CB = Craftback*), extra brewing options, a few enchanting expansions, and subtle mob drops.
 
-### **About:**
-Vanilla Recipes Reforged is a quality of life expansion, aiming to make small improvements to Minecraft in its crafting live. Features aim to enhance the game whilst still maintaining the vanilla experience. Inspired by many small other datapacks, and a few own ideas :)
+> **Note:** There is no in-game config menu right now. If you want to disable specific features, simply delete the matching files/folders inside the `.zip` file (see **Customization / Disabling Features** below).
 
-Future Updates Note:
-I try to update the pack when i can! No discord for now.
-
-CB=Craftback
-
-Checkout the Gallery for special recipes! 
 ![Energy Drink](https://cdn.modrinth.com/data/cached_images/bb486939a97dde982d80f9464fa036a7ab1d36fd.png)
 
+---
+
+## 📋 Features Overview
+
 <details>
-<summary>New Crafting Recipes</summary>
-  
-- Armadillo Scout to Bonemal (1 Aramadillo Scout sharpless to 1 Bone Meal)
-  
-- Amethyst Block to 4x Amethyst Shard (CB)
-  
-- Bone Block to 6x Bone (CB)
+<summary>🛠️ Crafting Recipes & Craftback (CB)</summary>
 
-- 6x Bone to Bone Block (Faster Crafting)
-  
-- Budding Amethyst out of amethyst block/cluster and diamondblock (Diamond Usage)
-  
-- Cinnabar out of Sulfur and netherrack 
-  
-- Furnance out of Cleanstone
-  
-- Cobweb out of strings
-  
-- Dried Kelp Block to 9 Dried Kelp (CB)
-  
-- Glow Inksac out of Inksac + Glow Berry or Lichen
-  
-- Honeycomb Block to 4x Honeycomb (CB)
-  
-- Magma Block to 4x Magma Cream (CB)
-  
-- Phantom Membrane out of Feather, Rotten Flesh and White Dye
-  (usefull when Phantoms deactivated via gamerule)
-  
-- Quartz-Block to 4x Quartz (CB)
-  
-- Wool to 4x Strings (CB)
-
-- All Chainmail-parts via Iron-Chain (same shape like normale armor just with iron chains)
-
-- Rotten-Flesh to Beef Jerky (it is better dried kelp ^^ Nutrition 5 and Saturation 9)
+- **Armadillo Scute → Bone Meal:** 1 Armadillo Scute (sharpless) → 1 Bone Meal
+- **Amethyst Block → 4× Amethyst Shard** *(CB)*
+- **Bone Block → 6× Bone** *(CB)*
+- **6× Bone → Bone Block** *(faster crafting)*
+- **Budding Amethyst:** Craft from Amethyst Block/Cluster + Diamond Block *(extra diamond usage)*
+- **Cinnabar:** Craft from Sulfur + Netherrack
+- **Furnace:** Craft from Smooth Stone / Cleanstone
+- **Cobweb:** Craft from String
+- **Dried Kelp Block → 9× Dried Kelp** *(CB)*
+- **Glow Ink Sac:** Craft from Ink Sac + Glow Berry or Lichen
+- **Honeycomb Block → 4× Honeycomb** *(CB)*
+- **Magma Block → 4× Magma Cream** *(CB)*
+- **Phantom Membrane:** Craft from Feather + Rotten Flesh + White Dye *(helpful when Phantoms are disabled via gamerule)*
+- **Quartz Block → 4× Nether Quartz** *(CB)*
+- **Wool → 4× String** *(CB)*
+- **Chainmail Armor:** Craft all chainmail pieces using Iron Chains in standard armor shapes
+- **Beef Jerky:** Craft from Rotten Flesh *(stronger alternative to dried kelp: Nutrition 5, Saturation 9)*
 
 </details>
 
 <details>
-<summary>New Blasting</summary>
+<summary>🔥 Blasting & Smelting</summary>
 
-- Raw-Copper/Iron/Gold Block to Copper/Iron/Gold Block
-  More storage while farming, and no craftback before smelting, faster smelting + more xp
-  
-- Crying Obisidan to 3x Ghast-Tears (Takes 1 Lava-Bucket in normal furnance)
+- **Raw Copper / Raw Iron / Raw Gold Blocks → Ingot Blocks:** Bulk storage while mining, no craftback step needed before smelting, faster smelting + more XP
+- **Crying Obsidian → 3× Ghast Tear:** Uses 1 Lava Bucket in a standard furnace
 
 </details>
 
 <details>
-<summary>New Brewing</summary>
-  
-- Chorus-Fruit to 3x Dreagon Breath
+<summary>🧪 Brewing</summary>
 
-- Sculk to 3 XP-Bottles
-
-- Wolf Armor to Turtle Master (Resistence & Slowness)
-
-- Hot Milk, out of Milk Bucket, 16x Stackable, removes debuffs
-
-- Hot Cocoa, out of Milk + Cocoa Beans, 16x Stackable, removes debuffs + 4 Hearth Absorption
-
-- Splash Hot Cocoa, + 4 Hearth Absorption (NO debuff remove!)
-
-- Poisonous Potaote with Awkward Potion >> Basic Poison Potion
-
-- Energy-Drink: Basic Swiftness Potion + Honey Block >> Energy Drink: 5Min +20% Speed and +10% Attack Speed (Haste 1), same as Splash Potion
-
+- **Chorus Fruit → 3× Dragon's Breath**
+- **Sculk → 3× Bottles o' Enchanting (XP Bottles)**
+- **Wolf Armor → Potion of the Turtle Master** *(Resistance & Slowness)*
+- **Hot Milk:** Brewed from Milk Bucket *(16× stackable, clears negative effects)*
+- **Hot Cocoa:** Brewed from Milk + Cocoa Beans *(16× stackable, clears negative effects + 4 Absorption hearts)*
+- **Splash Hot Cocoa:** Grants +4 Absorption hearts *(does **not** clear negative effects)*
+- **Poisonous Potato + Awkward Potion → Basic Potion of Poison**
+- **Energy Drink:** Basic Potion of Swiftness + Honey Block → **5 minutes** of **+20% Speed** and **+10% Attack Speed (Haste I)** *(also available as a Splash variant)*
 
 </details>
-
 
 <details>
-<summary>New Enchanting</summary>
+<summary>✨ Enchanting</summary>
 
-- Elytra can get Protection 4
-- Trident can get Looting 3
-
-</details>
+- **Elytra** can receive **Protection IV**
+- **Trident** can receive **Looting III**
 
 </details>
-
 
 <details>
-<summary>New Drops</summary>
+<summary> Drop & Loot Tweaks</summary>
 
-- Guardian drops Sponge (1%)
+- **Guardians** have a **1% chance** to drop a **Sponge**
 
 </details>
 
-No config/settings for now!
+---
 
-Just delete not needed recipes/functions directly in the zip file here:
+## ⚙️ Customization (Disabling Parts of the Datapack)
+Since there is no config UI yet, you can remove parts you do not want directly inside the datapack `.zip`:
 
-Custom-Recipes/Brewing/Furnance-Blast:
+- **Crafting, Brewing, Furnace & Blast Recipes:**
+  `vanilla-recipes-reforged/data/minecraft/recipe`
+- **Custom Enchantable Item Tags:**
+  `vanilla-recipes-reforged/data/minecraft/tags/item/enchantable`
+- **Infinity / Mending Exclusive Set:**
+  `vanilla-recipes-reforged/data/minecraft/tags/enchantment/exclusive_set`
+- **Mob Drops / Loot Tables:**
+  `vanilla-recipes-reforged/data/minecraft/loot_table/entities`
 
-\vanilla-recipes-reforged\data\minecraft\recipe
+---
 
-or 
+## 📥 Installation & Updates
+1. Download the `.zip` file and place it into your world's or server's `datapacks` folder.
+2. Run `/reload` in-game (or restart your server; relog in singleplayer if custom enchantments are involved).
+3. Updates are released whenever time allows – no dedicated Discord server for now.
 
-Custom-Enchanting:
+---
 
-\vanilla-recipes-reforged\data\minecraft\tags\item\enchantable
-
-or
-
-Infinity/Mending Feature:
-
-\vanilla-recipes-reforged\data\minecraft\tags\enchantment\exclusive_set
-
-or
-
-Custom-Drops:
-
-\vanilla-recipes-reforged\data\minecraft\loot_table\entities
-
-
-
-
-
-
-Icon from: https://icons8.com/icons
-Icon license: https://intercom.help/icons8-7fb7577e8170/en/articles/5534926-universal-multimedia-license-agreement-for-icons8
+## 🔗 Links & Credits
+- **More Datapacks:** [Ex0b1te on Modrinth](https://modrinth.com/user/Ex0b1te)
+- **GitHub:** [Ex0b1te on GitHub](https://github.com/ex0b1te)
+- **Icon:** [Icons8](https://icons8.com/icons) ([Icons8 Universal Multimedia License](https://intercom.help/icons8-7fb7577e8170/en/articles/5534926-universal-multimedia-license-agreement-for-icons8))
