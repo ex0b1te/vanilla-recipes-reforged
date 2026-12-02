@@ -4,6 +4,8 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 
 > **Note:** There is no in-game config menu right now. If you want to disable specific features, simply delete the matching files/folders inside the `.zip` file (see **Customization / Disabling Features** below).
 
+![🍺 New brew some beer!](https://cdn.modrinth.com/data/cached_images/cbb59bad050e1675861fc8a2dad80db117d7f87a.png)
+
 ![Energy Drink](https://cdn.modrinth.com/data/cached_images/bb486939a97dde982d80f9464fa036a7ab1d36fd.png)
 
 ---
@@ -54,6 +56,7 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 - **Splash Hot Cocoa:** Grants +4 Absorption hearts *(does **not** clear negative effects)*
 - **Poisonous Potato + Awkward Potion → Basic Potion of Poison**
 - **Energy Drink:** Basic Potion of Swiftness + Honey Block → **5 minutes** of **+20% Speed** and **+10% Attack Speed (Haste I)** *(also available as a Splash variant)*
+- **Beer:** Some Bad and some good effects :)
 
 </details>
 
@@ -61,7 +64,6 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 <summary>✨ Enchanting</summary>
 
 - **Elytra** can receive **Protection IV**
-- **Trident** can receive **Looting III**
 
 </details>
 
