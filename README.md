@@ -68,7 +68,7 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 </details>
 
 <details>
-<summary>Drop & Loot Tweaks</summary>
+<summary>💧 Drop & Loot Tweaks</summary>
 
 - **Guardians** have a **1% chance** to drop a **Sponge**
 
