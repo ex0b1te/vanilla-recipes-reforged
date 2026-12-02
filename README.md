@@ -52,7 +52,7 @@ Enhance your crafting, brewing, enchanting, and survival flow in **Minecraft Jav
 - **Sculk → 3× Bottles o' Enchanting (XP Bottles)**
 - **Wolf Armor → Potion of the Turtle Master** *(Resistance & Slowness)*
 - **Hot Milk:** Brewed from Milk Bucket *(16× stackable, clears negative effects)*
-- **Hot Cocoa:** Brewed from Milk + Cocoa Beans *(16× stackable, clears negative effects + 4 Absorption hearts)*
+- **Hot Cocoa:** Brewed from Milk + Cocoa Beans *(16× stackable, clears negative effects + 4 Absorption)*
 - **Splash Hot Cocoa:** Grants +4 Absorption hearts *(does **not** clear negative effects)*
 - **Poisonous Potato + Awkward Potion → Basic Potion of Poison**
 - **Energy Drink:** Basic Potion of Swiftness + Honey Block → **5 minutes** of **+20% Speed** and **+10% Attack Speed (Haste I)** *(also available as a Splash variant)*
